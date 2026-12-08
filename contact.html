@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Reading · Mystic Readings</title>
+  <meta name="description" content="Book a tarot reading with Aadhya of Mystic Readings in Jammu, or message on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">
+        <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg>
+        Mystic Readings
+      </a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false">Menu</button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="readings.html">Readings</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="btn btn-small" href="contact.html">Book a reading</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Book &amp; contact</span>
+        <h1>Let's find a time</h1>
+        <p class="lede">Fill in the form and I'll reply to confirm a slot. Prefer to chat first? Just message me on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap grid-2">
+        <form id="booking-form" class="form" novalidate>
+          <div class="form-status" role="status" hidden></div>
+
+          <div class="row">
+            <div>
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="reading">Reading</label>
+              <select id="reading" name="reading" required>
+                <option value="one-question">One Question · ₹399</option>
+                <option value="full">Full Reading · ₹599</option>
+                <option value="not-sure">Not sure, help me choose</option>
+              </select>
+            </div>
+            <div>
+              <label for="mode">How would you like to meet?</label>
+              <select id="mode" name="mode" required>
+                <option>In person (Jammu)</option>
+                <option>Phone call</option>
+                <option>Video call</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="when">Preferred day &amp; time <span style="color:var(--muted)">(optional)</span></label>
+            <input id="when" name="preferred_time" type="text" placeholder="e.g. Saturday evening">
+          </div>
+
+          <div>
+            <label for="question">What's on your mind? <span style="color:var(--muted)">(optional)</span></label>
+            <textarea id="question" name="question" placeholder="A line or two is enough, e.g. a career change I'm unsure about."></textarea>
+          </div>
+
+          <div class="actions" style="margin-top:0.4rem">
+            <button class="btn" type="submit">Send booking request</button>
+            <button class="btn btn-ghost" type="button" data-form-whatsapp>Send on WhatsApp instead</button>
+          </div>
+          <p class="hint">Your details are only used to arrange your reading.</p>
+        </form>
+
+        <aside>
+          <ul class="contact-list">
+            <li><span>WhatsApp</span><a href="#" data-whatsapp="Hello Aadhya, I have a question about readings.">+91 60050 13446</a></li>
+            <li><span>Location</span>Jammu, J&amp;K</li>
+            <li><span>Online</span>Phone and video calls, anywhere</li>
+            <li><span>Timings</span>By appointment</li>
+          </ul>
+
+          <h2 style="font-size:1.9rem">Questions</h2>
+          <details>
+            <summary>Do I need to know anything about tarot?</summary>
+            <p>Not at all. I'll explain everything as we go. Many people who book have never had a reading before.</p>
+          </details>
+          <details>
+            <summary>Can you tell me exactly what will happen?</summary>
+            <p>No, and I'd be wary of anyone who says they can. A reading shows patterns and possibilities so you can make better choices.</p>
+          </details>
+          <details>
+            <summary>Which reading should I choose?</summary>
+            <p>If there's one thing on your mind, choose One Question. If several things feel connected, or you want the bigger picture, choose the Full Reading.</p>
+          </details>
+          <details>
+            <summary>Are call readings as good as in person?</summary>
+            <p>Yes. On video I shuffle and lay out the cards on camera, so you see everything as it happens.</p>
+          </details>
+          <details>
+            <summary>Is what I share kept private?</summary>
+            <p>Always. Nothing from your reading is shared with anyone.</p>
+          </details>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="wordmark" href="index.html">Mystic Readings</a>
+        <p style="margin-top:0.8rem;max-width:26em">Tarot readings by Aadhya in Jammu, and online for anywhere.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="readings.html">Readings</a></li>
+          <li><a href="contact.html">Contact &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#" data-whatsapp="Hello Aadhya, I'd like to book a reading.">WhatsApp: +91 60050 13446</a></li>
+          <li>Jammu, J&amp;K</li>
+          <li>By appointment</li>
+        </ul>
+      </div>
+      <p class="footer-note">© <span data-year></span> Mystic Readings. Readings are for reflection and guidance and are not a substitute for medical, legal, financial or psychological advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
